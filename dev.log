@@ -1,0 +1,1339 @@
+
+> stanford_ai_town@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.3 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.52.70:3000
+✓ Ready in 300ms
+
+ GET / 200 in 267ms (next.js: 111ms, application-code: 156ms)
+ GET / 200 in 31ms (next.js: 5ms, application-code: 27ms)
+[browser]     at new Text (http://localhost:3000/_next/static/chunks/node_modules_pixi_js_lib_scene_0z.hfh5._.js:11784:217)
+    at GameCanvas.useEffect (http://localhost:3000/_next/static/chunks/_0eqjtvn._.js:11925:38)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:15087:22)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:965:74)
+    at commitHookEffectListMount (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:7255:167)
+    at commitHookPassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:7290:60)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8689:33)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8750:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8750:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8750:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8750:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8693:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8693:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8693:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8750:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8750:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316) (components/GameCanvas.tsx:222:26)
+ POST /api/plan 200 in 137ms (next.js: 123ms, application-code: 14ms)
+ POST /api/plan 200 in 4ms (next.js: 1745µs, application-code: 3ms)
+ POST /api/plan 200 in 4ms (next.js: 1500µs, application-code: 3ms)
+ POST /api/plan 200 in 3ms (next.js: 835µs, application-code: 1999µs)
+ POST /api/plan 200 in 5ms (next.js: 1603µs, application-code: 3ms)
+ POST /api/plan 200 in 3ms (next.js: 937µs, application-code: 1880µs)
+ POST /api/chat 200 in 30ms (next.js: 26ms, application-code: 5ms)
+[browser]     at GameCanvas.useEffect (http://localhost:3000/_next/static/chunks/_0eqjtvn._.js:11998:28)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:15087:22)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:965:74)
+    at commitHookEffectListMount (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:7255:167)
+    at commitHookPassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:7290:60)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8689:33)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8750:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8750:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8750:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8750:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8693:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8693:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8693:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8750:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8750:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17) (components/GameCanvas.tsx:306:14)
+[browser]     at GameCanvas.useEffect (http://localhost:3000/_next/static/chunks/_0eqjtvn._.js:11999:28)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:15087:22)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:965:74)
+    at commitHookEffectListMount (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:7255:167)
+    at commitHookPassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:7290:60)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8689:33)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8750:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8750:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8750:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8750:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8693:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8693:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8693:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8750:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8750:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17) (components/GameCanvas.tsx:307:14)
+[browser]     at GameCanvas.useEffect (http://localhost:3000/_next/static/chunks/_0eqjtvn._.js:12000:28)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:15087:22)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:965:74)
+    at commitHookEffectListMount (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:7255:167)
+    at commitHookPassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:7290:60)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8689:33)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8750:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8750:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8750:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8750:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8693:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8693:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8693:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8750:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8750:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17) (components/GameCanvas.tsx:308:14)
+[browser]     at GameCanvas.useEffect (http://localhost:3000/_next/static/chunks/_0eqjtvn._.js:12002:28)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:15087:22)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:965:74)
+    at commitHookEffectListMount (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:7255:167)
+    at commitHookPassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:7290:60)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8689:33)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8750:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8750:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8750:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8750:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8693:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8693:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8693:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8750:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8750:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17)
+    at recursivelyTraversePassiveMountEffects (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8676:316)
+    at commitPassiveMountOnFiber (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:8688:17) (components/GameCanvas.tsx:310:14)
+ POST /api/plan 200 in 6ms (next.js: 1515µs, application-code: 4ms)
+ POST /api/plan 200 in 5ms (next.js: 1352µs, application-code: 3ms)
+ POST /api/plan 200 in 5ms (next.js: 1728µs, application-code: 3ms)
+ POST /api/plan 200 in 3ms (next.js: 969µs, application-code: 1995µs)
+ POST /api/plan 200 in 4ms (next.js: 1441µs, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 1115µs, application-code: 1774µs)
+ POST /api/plan 200 in 3ms (next.js: 868µs, application-code: 2ms)
+ POST /api/plan 200 in 5ms (next.js: 1597µs, application-code: 4ms)
+ POST /api/plan 200 in 2ms (next.js: 714µs, application-code: 1621µs)
+ POST /api/plan 200 in 3ms (next.js: 1164µs, application-code: 1981µs)
+ POST /api/plan 200 in 2ms (next.js: 792µs, application-code: 1700µs)
+ POST /api/plan 200 in 5ms (next.js: 1600µs, application-code: 3ms)
+ POST /api/plan 200 in 3ms (next.js: 940µs, application-code: 2ms)
+ POST /api/chat 200 in 5ms (next.js: 2ms, application-code: 3ms)
+ POST /api/plan 200 in 21ms (next.js: 3ms, application-code: 17ms)
+ POST /api/plan 200 in 4ms (next.js: 953µs, application-code: 3ms)
+ POST /api/plan 200 in 25ms (next.js: 7ms, application-code: 18ms)
+ POST /api/plan 200 in 17ms (next.js: 5ms, application-code: 12ms)
+ POST /api/plan 200 in 4ms (next.js: 1295µs, application-code: 2ms)
+ POST /api/plan 200 in 5ms (next.js: 1397µs, application-code: 4ms)
+ POST /api/chat 200 in 16ms (next.js: 10ms, application-code: 6ms)
+ POST /api/plan 200 in 5ms (next.js: 1818µs, application-code: 3ms)
+ POST /api/plan 200 in 3ms (next.js: 1033µs, application-code: 1525µs)
+ POST /api/plan 200 in 16ms (next.js: 5ms, application-code: 11ms)
+ POST /api/plan 200 in 7ms (next.js: 2ms, application-code: 5ms)
+ POST /api/plan 200 in 13ms (next.js: 7ms, application-code: 6ms)
+ POST /api/plan 200 in 4ms (next.js: 1260µs, application-code: 2ms)
+ POST /api/plan 200 in 4ms (next.js: 1873µs, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 812µs, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 1128µs, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 986µs, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 876µs, application-code: 1856µs)
+ POST /api/plan 200 in 2ms (next.js: 663µs, application-code: 1435µs)
+ POST /api/plan 200 in 7ms (next.js: 3ms, application-code: 4ms)
+ POST /api/plan 200 in 5ms (next.js: 1552µs, application-code: 4ms)
+ POST /api/plan 200 in 18ms (next.js: 9ms, application-code: 10ms)
+ POST /api/plan 200 in 3ms (next.js: 1299µs, application-code: 2ms)
+ POST /api/plan 200 in 6ms (next.js: 3ms, application-code: 3ms)
+ POST /api/plan 200 in 7ms (next.js: 1301µs, application-code: 5ms)
+ POST /api/plan 200 in 11ms (next.js: 4ms, application-code: 8ms)
+ POST /api/plan 200 in 5ms (next.js: 1693µs, application-code: 3ms)
+ POST /api/plan 200 in 5ms (next.js: 1989µs, application-code: 3ms)
+ POST /api/plan 200 in 8ms (next.js: 2ms, application-code: 6ms)
+ POST /api/plan 200 in 4ms (next.js: 1041µs, application-code: 2ms)
+ POST /api/plan 200 in 6ms (next.js: 1106µs, application-code: 5ms)
+ POST /api/plan 200 in 10ms (next.js: 4ms, application-code: 6ms)
+ POST /api/plan 200 in 4ms (next.js: 1676µs, application-code: 2ms)
+ POST /api/plan 200 in 4ms (next.js: 1439µs, application-code: 2ms)
+ POST /api/plan 200 in 7ms (next.js: 1530µs, application-code: 5ms)
+ POST /api/plan 200 in 8ms (next.js: 2ms, application-code: 6ms)
+ POST /api/plan 200 in 28ms (next.js: 5ms, application-code: 23ms)
+ POST /api/chat 200 in 4ms (next.js: 1460µs, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 1179µs, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 1317µs, application-code: 1540µs)
+ POST /api/plan 200 in 4ms (next.js: 1514µs, application-code: 3ms)
+ POST /api/plan 200 in 5ms (next.js: 805µs, application-code: 4ms)
+ POST /api/plan 200 in 13ms (next.js: 5ms, application-code: 8ms)
+ POST /api/plan 200 in 5ms (next.js: 2ms, application-code: 3ms)
+ POST /api/plan 200 in 5ms (next.js: 2ms, application-code: 3ms)
+ POST /api/plan 200 in 5ms (next.js: 1583µs, application-code: 3ms)
+ POST /api/plan 200 in 3ms (next.js: 1345µs, application-code: 1480µs)
+ POST /api/plan 200 in 3ms (next.js: 1112µs, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 1246µs, application-code: 1926µs)
+ POST /api/chat 200 in 14ms (next.js: 3ms, application-code: 12ms)
+ POST /api/plan 200 in 4ms (next.js: 1355µs, application-code: 3ms)
+ POST /api/plan 200 in 3ms (next.js: 871µs, application-code: 2ms)
+ POST /api/plan 200 in 4ms (next.js: 1480µs, application-code: 3ms)
+ POST /api/plan 200 in 3ms (next.js: 1187µs, application-code: 1572µs)
+ POST /api/plan 200 in 3ms (next.js: 1407µs, application-code: 1914µs)
+ POST /api/plan 200 in 3ms (next.js: 1161µs, application-code: 2ms)
+ POST /api/plan 200 in 5ms (next.js: 1728µs, application-code: 3ms)
+ POST /api/plan 200 in 2ms (next.js: 658µs, application-code: 1583µs)
+ POST /api/plan 200 in 3ms (next.js: 998µs, application-code: 1961µs)
+ POST /api/plan 200 in 3ms (next.js: 680µs, application-code: 1847µs)
+ POST /api/plan 200 in 4ms (next.js: 1061µs, application-code: 3ms)
+ POST /api/plan 200 in 2ms (next.js: 690µs, application-code: 1522µs)
+ POST /api/plan 200 in 2ms (next.js: 785µs, application-code: 1699µs)
+ POST /api/plan 200 in 2ms (next.js: 743µs, application-code: 1447µs)
+ POST /api/plan 200 in 4ms (next.js: 1522µs, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 1019µs, application-code: 1781µs)
+ POST /api/plan 200 in 5ms (next.js: 1681µs, application-code: 3ms)
+ POST /api/plan 200 in 4ms (next.js: 1216µs, application-code: 3ms)
+ POST /api/chat 200 in 4ms (next.js: 1220µs, application-code: 3ms)
+ POST /api/plan 200 in 3ms (next.js: 1071µs, application-code: 2ms)
+ POST /api/chat 200 in 4ms (next.js: 1504µs, application-code: 2ms)
+ POST /api/plan 200 in 4ms (next.js: 945µs, application-code: 3ms)
+ POST /api/plan 200 in 3ms (next.js: 1068µs, application-code: 1670µs)
+ POST /api/plan 200 in 6ms (next.js: 2ms, application-code: 3ms)
+ POST /api/plan 200 in 4ms (next.js: 1906µs, application-code: 1922µs)
+ POST /api/plan 200 in 5ms (next.js: 2ms, application-code: 3ms)
+ POST /api/plan 200 in 4ms (next.js: 1893µs, application-code: 1638µs)
+ POST /api/plan 200 in 4ms (next.js: 1218µs, application-code: 3ms)
+ POST /api/plan 200 in 3ms (next.js: 1373µs, application-code: 1837µs)
+ POST /api/plan 200 in 6ms (next.js: 3ms, application-code: 3ms)
+ POST /api/plan 200 in 8ms (next.js: 3ms, application-code: 5ms)
+ POST /api/plan 200 in 3ms (next.js: 1195µs, application-code: 2ms)
+ POST /api/plan 200 in 4ms (next.js: 1425µs, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 1147µs, application-code: 1672µs)
+ POST /api/plan 200 in 5ms (next.js: 1258µs, application-code: 4ms)
+ POST /api/plan 200 in 4ms (next.js: 1441µs, application-code: 2ms)
+ POST /api/plan 200 in 2ms (next.js: 598µs, application-code: 1852µs)
+ POST /api/plan 200 in 4ms (next.js: 1398µs, application-code: 3ms)
+ POST /api/plan 200 in 3ms (next.js: 1424µs, application-code: 1641µs)
+ POST /api/plan 200 in 3ms (next.js: 1276µs, application-code: 2ms)
+ POST /api/plan 200 in 4ms (next.js: 1181µs, application-code: 2ms)
+ POST /api/chat 200 in 4ms (next.js: 1288µs, application-code: 3ms)
+ POST /api/plan 200 in 3ms (next.js: 933µs, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 791µs, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 1005µs, application-code: 2ms)
+ POST /api/plan 200 in 2ms (next.js: 668µs, application-code: 1751µs)
+ POST /api/plan 200 in 5ms (next.js: 1502µs, application-code: 4ms)
+ POST /api/plan 200 in 2ms (next.js: 815µs, application-code: 1590µs)
+ POST /api/plan 200 in 17ms (next.js: 3ms, application-code: 13ms)
+ POST /api/plan 200 in 7ms (next.js: 1384µs, application-code: 6ms)
+ POST /api/plan 200 in 3ms (next.js: 1283µs, application-code: 1951µs)
+ POST /api/plan 200 in 5ms (next.js: 1397µs, application-code: 3ms)
+ POST /api/plan 200 in 4ms (next.js: 925µs, application-code: 3ms)
+ POST /api/plan 200 in 3ms (next.js: 954µs, application-code: 2ms)
+ POST /api/plan 200 in 2ms (next.js: 817µs, application-code: 1672µs)
+ POST /api/plan 200 in 3ms (next.js: 1054µs, application-code: 2ms)
+ POST /api/plan 200 in 2ms (next.js: 709µs, application-code: 1627µs)
+ POST /api/plan 200 in 3ms (next.js: 890µs, application-code: 1981µs)
+ POST /api/plan 200 in 2ms (next.js: 671µs, application-code: 1641µs)
+ POST /api/plan 200 in 12ms (next.js: 5ms, application-code: 8ms)
+ POST /api/plan 200 in 5ms (next.js: 2ms, application-code: 3ms)
+ POST /api/plan 200 in 10ms (next.js: 3ms, application-code: 7ms)
+ POST /api/plan 200 in 7ms (next.js: 1114µs, application-code: 6ms)
+ POST /api/plan 200 in 3ms (next.js: 837µs, application-code: 2ms)
+ POST /api/plan 200 in 120ms (next.js: 98ms, application-code: 22ms)
+ POST /api/plan 200 in 22ms (next.js: 10ms, application-code: 12ms)
+ POST /api/plan 200 in 4ms (next.js: 1124µs, application-code: 3ms)
+ POST /api/plan 200 in 8ms (next.js: 4ms, application-code: 4ms)
+ POST /api/plan 200 in 6ms (next.js: 2ms, application-code: 4ms)
+ POST /api/plan 200 in 3ms (next.js: 1091µs, application-code: 1993µs)
+ POST /api/plan 200 in 4ms (next.js: 1945µs, application-code: 3ms)
+ POST /api/plan 200 in 3ms (next.js: 757µs, application-code: 2ms)
+ POST /api/plan 200 in 5ms (next.js: 1361µs, application-code: 3ms)
+ POST /api/plan 200 in 3ms (next.js: 957µs, application-code: 1750µs)
+ POST /api/plan 200 in 3ms (next.js: 772µs, application-code: 1800µs)
+ POST /api/plan 200 in 8ms (next.js: 3ms, application-code: 5ms)
+ POST /api/plan 200 in 2ms (next.js: 689µs, application-code: 1633µs)
+ POST /api/plan 200 in 4ms (next.js: 1058µs, application-code: 3ms)
+ POST /api/plan 200 in 2ms (next.js: 799µs, application-code: 1531µs)
+ POST /api/chat 200 in 5ms (next.js: 1917µs, application-code: 3ms)
+ POST /api/plan 200 in 3ms (next.js: 941µs, application-code: 2ms)
+ POST /api/plan 200 in 4ms (next.js: 1678µs, application-code: 1861µs)
+ POST /api/plan 200 in 14ms (next.js: 2ms, application-code: 11ms)
+ POST /api/plan 200 in 8ms (next.js: 2ms, application-code: 6ms)
+ POST /api/plan 200 in 6ms (next.js: 3ms, application-code: 3ms)
+ POST /api/plan 200 in 4ms (next.js: 1485µs, application-code: 2ms)
+ POST /api/plan 200 in 4ms (next.js: 1945µs, application-code: 2ms)
+ POST /api/plan 200 in 4ms (next.js: 1151µs, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 1245µs, application-code: 2ms)
+ POST /api/plan 200 in 2ms (next.js: 662µs, application-code: 1696µs)
+ POST /api/plan 200 in 3ms (next.js: 1105µs, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 1050µs, application-code: 1879µs)
+ POST /api/plan 200 in 3ms (next.js: 656µs, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 915µs, application-code: 1968µs)
+ POST /api/plan 200 in 3ms (next.js: 637µs, application-code: 1884µs)
+ POST /api/plan 200 in 5ms (next.js: 1221µs, application-code: 4ms)
+ POST /api/plan 200 in 3ms (next.js: 1051µs, application-code: 2ms)
+ POST /api/plan 200 in 22ms (next.js: 12ms, application-code: 10ms)
+ POST /api/plan 200 in 6ms (next.js: 1512µs, application-code: 5ms)
+ POST /api/plan 200 in 3ms (next.js: 900µs, application-code: 3ms)
+ POST /api/plan 200 in 3ms (next.js: 917µs, application-code: 1946µs)
+ POST /api/plan 200 in 2ms (next.js: 668µs, application-code: 1719µs)
+ POST /api/plan 200 in 4ms (next.js: 2ms, application-code: 2ms)
+ POST /api/plan 200 in 4ms (next.js: 1511µs, application-code: 3ms)
+ POST /api/plan 200 in 3ms (next.js: 1044µs, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 855µs, application-code: 1840µs)
+ POST /api/plan 200 in 3ms (next.js: 1131µs, application-code: 1671µs)
+ POST /api/plan 200 in 3ms (next.js: 663µs, application-code: 1948µs)
+ POST /api/plan 200 in 3ms (next.js: 1057µs, application-code: 2ms)
+ POST /api/plan 200 in 2ms (next.js: 688µs, application-code: 1399µs)
+ POST /api/plan 200 in 3ms (next.js: 811µs, application-code: 2ms)
+ POST /api/plan 200 in 4ms (next.js: 1010µs, application-code: 3ms)
+ POST /api/plan 200 in 5ms (next.js: 1851µs, application-code: 3ms)
+ POST /api/plan 200 in 2ms (next.js: 714µs, application-code: 1624µs)
+ POST /api/plan 200 in 6ms (next.js: 2ms, application-code: 3ms)
+ POST /api/plan 200 in 3ms (next.js: 713µs, application-code: 2ms)
+ POST /api/plan 200 in 18ms (next.js: 8ms, application-code: 11ms)
+ POST /api/plan 200 in 5ms (next.js: 1875µs, application-code: 3ms)
+ POST /api/plan 200 in 4ms (next.js: 1282µs, application-code: 3ms)
+ POST /api/plan 200 in 4ms (next.js: 1668µs, application-code: 1891µs)
+ POST /api/plan 200 in 3ms (next.js: 1405µs, application-code: 1903µs)
+ POST /api/plan 200 in 2ms (next.js: 516µs, application-code: 1930µs)
+ POST /api/chat 200 in 5ms (next.js: 2ms, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 934µs, application-code: 2ms)
+ POST /api/plan 200 in 2ms (next.js: 642µs, application-code: 1564µs)
+ POST /api/plan 200 in 4ms (next.js: 1568µs, application-code: 3ms)
+ POST /api/plan 200 in 2ms (next.js: 738µs, application-code: 1525µs)
+ POST /api/plan 200 in 3ms (next.js: 896µs, application-code: 2ms)
+ POST /api/chat 200 in 4ms (next.js: 1601µs, application-code: 3ms)
+ POST /api/chat 200 in 1977µs (next.js: 557µs, application-code: 1420µs)
+ POST /api/plan 200 in 3ms (next.js: 812µs, application-code: 2ms)
+ POST /api/plan 200 in 5ms (next.js: 2ms, application-code: 3ms)
+ POST /api/plan 200 in 47ms (next.js: 5ms, application-code: 42ms)
+ POST /api/plan 200 in 29ms (next.js: 6ms, application-code: 23ms)
+ POST /api/plan 200 in 5ms (next.js: 1477µs, application-code: 3ms)
+ POST /api/chat 200 in 5ms (next.js: 3ms, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 763µs, application-code: 2ms)
+ POST /api/plan 200 in 13ms (next.js: 4ms, application-code: 9ms)
+ POST /api/plan 200 in 4ms (next.js: 1399µs, application-code: 2ms)
+ POST /api/plan 200 in 4ms (next.js: 1231µs, application-code: 3ms)
+ POST /api/plan 200 in 3ms (next.js: 819µs, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 750µs, application-code: 2ms)
+ POST /api/plan 200 in 2ms (next.js: 640µs, application-code: 1541µs)
+ POST /api/plan 200 in 3ms (next.js: 790µs, application-code: 2ms)
+ POST /api/plan 200 in 2ms (next.js: 933µs, application-code: 1468µs)
+ POST /api/plan 200 in 4ms (next.js: 1793µs, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 631µs, application-code: 1938µs)
+ POST /api/plan 200 in 3ms (next.js: 826µs, application-code: 1796µs)
+ POST /api/plan 200 in 3ms (next.js: 997µs, application-code: 1744µs)
+ POST /api/plan 200 in 2ms (next.js: 621µs, application-code: 1574µs)
+ POST /api/plan 200 in 3ms (next.js: 799µs, application-code: 1933µs)
+ POST /api/plan 200 in 3ms (next.js: 1261µs, application-code: 1745µs)
+ POST /api/plan 200 in 2ms (next.js: 592µs, application-code: 1788µs)
+ POST /api/plan 200 in 4ms (next.js: 1050µs, application-code: 2ms)
+ POST /api/plan 200 in 6ms (next.js: 3ms, application-code: 2ms)
+ POST /api/plan 200 in 25ms (next.js: 16ms, application-code: 8ms)
+ POST /api/plan 200 in 3ms (next.js: 1379µs, application-code: 2ms)
+ POST /api/plan 200 in 8ms (next.js: 4ms, application-code: 5ms)
+ POST /api/plan 200 in 5ms (next.js: 1600µs, application-code: 3ms)
+ POST /api/plan 200 in 2ms (next.js: 813µs, application-code: 1639µs)
+ POST /api/plan 200 in 3ms (next.js: 940µs, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 727µs, application-code: 1869µs)
+ POST /api/plan 200 in 3ms (next.js: 1355µs, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 836µs, application-code: 2ms)
+ POST /api/plan 200 in 2ms (next.js: 680µs, application-code: 1484µs)
+ POST /api/plan 200 in 3ms (next.js: 1324µs, application-code: 2ms)
+ POST /api/plan 200 in 4ms (next.js: 775µs, application-code: 3ms)
+ POST /api/plan 200 in 5ms (next.js: 1657µs, application-code: 3ms)
+ POST /api/plan 200 in 4ms (next.js: 1265µs, application-code: 2ms)
+ POST /api/plan 200 in 4ms (next.js: 1851µs, application-code: 1695µs)
+ POST /api/chat 200 in 7ms (next.js: 1651µs, application-code: 5ms)
+ POST /api/plan 200 in 6ms (next.js: 4ms, application-code: 3ms)
+ POST /api/plan 200 in 8ms (next.js: 1553µs, application-code: 6ms)
+ POST /api/plan 200 in 24ms (next.js: 3ms, application-code: 20ms)
+ POST /api/plan 200 in 3ms (next.js: 813µs, application-code: 1889µs)
+ POST /api/plan 200 in 3ms (next.js: 1018µs, application-code: 1868µs)
+ POST /api/plan 200 in 3ms (next.js: 998µs, application-code: 1874µs)
+ POST /api/plan 200 in 4ms (next.js: 1025µs, application-code: 3ms)
+ POST /api/plan 200 in 2ms (next.js: 684µs, application-code: 1586µs)
+ POST /api/plan 200 in 10ms (next.js: 3ms, application-code: 7ms)
+ POST /api/chat 200 in 9ms (next.js: 4ms, application-code: 4ms)
+ POST /api/plan 200 in 3ms (next.js: 1027µs, application-code: 2ms)
+ POST /api/plan 200 in 4ms (next.js: 1133µs, application-code: 2ms)
+ POST /api/plan 200 in 5ms (next.js: 1267µs, application-code: 4ms)
+ POST /api/plan 200 in 3ms (next.js: 989µs, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 851µs, application-code: 1844µs)
+ POST /api/plan 200 in 2ms (next.js: 699µs, application-code: 1433µs)
+ POST /api/plan 200 in 3ms (next.js: 1126µs, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 869µs, application-code: 2ms)
+ POST /api/plan 200 in 17ms (next.js: 5ms, application-code: 12ms)
+ POST /api/plan 200 in 7ms (next.js: 1961µs, application-code: 5ms)
+ POST /api/plan 200 in 31ms (next.js: 5ms, application-code: 26ms)
+ POST /api/plan 200 in 7ms (next.js: 4ms, application-code: 3ms)
+ POST /api/plan 200 in 4ms (next.js: 1425µs, application-code: 3ms)
+ POST /api/plan 200 in 3ms (next.js: 725µs, application-code: 2ms)
+ POST /api/plan 200 in 31ms (next.js: 13ms, application-code: 18ms)
+ POST /api/plan 200 in 5ms (next.js: 847µs, application-code: 4ms)
+ POST /api/plan 200 in 5ms (next.js: 1706µs, application-code: 3ms)
+ POST /api/plan 200 in 7ms (next.js: 4ms, application-code: 3ms)
+ POST /api/plan 200 in 3ms (next.js: 1096µs, application-code: 2ms)
+ POST /api/chat 200 in 7ms (next.js: 4ms, application-code: 4ms)
+ POST /api/plan 200 in 3ms (next.js: 1139µs, application-code: 1838µs)
+ POST /api/plan 200 in 3ms (next.js: 1123µs, application-code: 1500µs)
+ POST /api/plan 200 in 4ms (next.js: 1038µs, application-code: 3ms)
+ POST /api/plan 200 in 3ms (next.js: 781µs, application-code: 3ms)
+ POST /api/plan 200 in 3ms (next.js: 1018µs, application-code: 2ms)
+ POST /api/plan 200 in 2ms (next.js: 629µs, application-code: 1462µs)
+ POST /api/plan 200 in 3ms (next.js: 849µs, application-code: 1767µs)
+ POST /api/plan 200 in 5ms (next.js: 2ms, application-code: 3ms)
+ POST /api/plan 200 in 3ms (next.js: 1192µs, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 690µs, application-code: 2ms)
+ POST /api/plan 200 in 4ms (next.js: 1574µs, application-code: 3ms)
+ POST /api/plan 200 in 3ms (next.js: 806µs, application-code: 2ms)
+ POST /api/chat 200 in 5ms (next.js: 1995µs, application-code: 3ms)
+ POST /api/plan 200 in 3ms (next.js: 921µs, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 931µs, application-code: 1862µs)
+ POST /api/plan 200 in 4ms (next.js: 1401µs, application-code: 2ms)
+ POST /api/plan 200 in 4ms (next.js: 1693µs, application-code: 1821µs)
+ POST /api/plan 200 in 3ms (next.js: 718µs, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 689µs, application-code: 2ms)
+ POST /api/chat 200 in 4ms (next.js: 1201µs, application-code: 3ms)
+ POST /api/plan 200 in 3ms (next.js: 1167µs, application-code: 1830µs)
+ POST /api/plan 200 in 3ms (next.js: 1008µs, application-code: 1612µs)
+ POST /api/plan 200 in 5ms (next.js: 1873µs, application-code: 3ms)
+ POST /api/plan 200 in 2ms (next.js: 716µs, application-code: 1761µs)
+ POST /api/plan 200 in 3ms (next.js: 798µs, application-code: 1976µs)
+ POST /api/plan 200 in 2ms (next.js: 639µs, application-code: 1478µs)
+ POST /api/plan 200 in 3ms (next.js: 814µs, application-code: 1921µs)
+ POST /api/plan 200 in 4ms (next.js: 1379µs, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 823µs, application-code: 1864µs)
+ POST /api/plan 200 in 4ms (next.js: 1317µs, application-code: 3ms)
+ POST /api/plan 200 in 5ms (next.js: 3ms, application-code: 2ms)
+ POST /api/plan 200 in 6ms (next.js: 4ms, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 922µs, application-code: 1698µs)
+ POST /api/plan 200 in 8ms (next.js: 4ms, application-code: 4ms)
+ POST /api/plan 200 in 2ms (next.js: 639µs, application-code: 1674µs)
+ POST /api/plan 200 in 3ms (next.js: 1142µs, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 842µs, application-code: 1696µs)
+ POST /api/plan 200 in 12ms (next.js: 4ms, application-code: 8ms)
+ POST /api/plan 200 in 4ms (next.js: 1472µs, application-code: 3ms)
+ POST /api/chat 200 in 4ms (next.js: 1534µs, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 1058µs, application-code: 2ms)
+ POST /api/chat 200 in 3ms (next.js: 912µs, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 872µs, application-code: 1882µs)
+ POST /api/plan 200 in 2ms (next.js: 1050µs, application-code: 1392µs)
+ POST /api/plan 200 in 3ms (next.js: 747µs, application-code: 1934µs)
+ POST /api/plan 200 in 3ms (next.js: 597µs, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 887µs, application-code: 2ms)
+ POST /api/plan 200 in 2ms (next.js: 596µs, application-code: 1485µs)
+ POST /api/plan 200 in 4ms (next.js: 819µs, application-code: 3ms)
+ POST /api/plan 200 in 2ms (next.js: 614µs, application-code: 1622µs)
+ POST /api/plan 200 in 4ms (next.js: 1196µs, application-code: 2ms)
+ POST /api/plan 200 in 4ms (next.js: 989µs, application-code: 3ms)
+ POST /api/plan 200 in 4ms (next.js: 1437µs, application-code: 3ms)
+ POST /api/plan 200 in 8ms (next.js: 2ms, application-code: 5ms)
+✓ Compiled in 917ms
+[browser] ./components/GameCanvas.tsx:6:1
+Export TILE_ATLAS doesn't exist in target module
+  4 | import * as PIXI from "pixi.js";
+  5 | import { AgentState, MapData, WorldState } from "@/types";
+> 6 | import { TILE_ATLAS } from "@/data/map";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface GameCanvasProps {
+  9 |   mapData: MapData;
+
+The export TILE_ATLAS was not found in module [project]/data/map.ts [app-client] (ecmascript).
+Did you mean to import TILESET_COLS?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./components/GameCanvas.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/GameCanvas.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component] 
+[browser] ./components/GameCanvas.tsx:6:1
+Export TILE_ATLAS doesn't exist in target module
+  4 | import * as PIXI from "pixi.js";
+  5 | import { AgentState, MapData, WorldState } from "@/types";
+> 6 | import { TILE_ATLAS } from "@/data/map";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface GameCanvasProps {
+  9 |   mapData: MapData;
+
+The export TILE_ATLAS was not found in module [project]/data/map.ts [app-ssr] (ecmascript).
+Did you mean to import TILESET_COLS?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./components/GameCanvas.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/GameCanvas.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component] 
+[browser] ./components/GameCanvas.tsx:6:1
+Export TILE_ATLAS doesn't exist in target module
+  4 | import * as PIXI from "pixi.js";
+  5 | import { AgentState, MapData, WorldState } from "@/types";
+> 6 | import { TILE_ATLAS } from "@/data/map";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface GameCanvasProps {
+  9 |   mapData: MapData;
+
+The export TILE_ATLAS was not found in module [project]/data/map.ts [app-client] (ecmascript).
+Did you mean to import TILESET_COLS?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./components/GameCanvas.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/GameCanvas.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component] 
+[browser] ./components/GameCanvas.tsx:6:1
+Export TILE_ATLAS doesn't exist in target module
+  4 | import * as PIXI from "pixi.js";
+  5 | import { AgentState, MapData, WorldState } from "@/types";
+> 6 | import { TILE_ATLAS } from "@/data/map";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface GameCanvasProps {
+  9 |   mapData: MapData;
+
+The export TILE_ATLAS was not found in module [project]/data/map.ts [app-ssr] (ecmascript).
+Did you mean to import TILESET_COLS?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./components/GameCanvas.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/GameCanvas.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component] 
+[browser] ./components/GameCanvas.tsx:6:1
+Export TILE_ATLAS doesn't exist in target module
+  4 | import * as PIXI from "pixi.js";
+  5 | import { AgentState, MapData, WorldState } from "@/types";
+> 6 | import { TILE_ATLAS } from "@/data/map";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface GameCanvasProps {
+  9 |   mapData: MapData;
+
+The export TILE_ATLAS was not found in module [project]/data/map.ts [app-client] (ecmascript).
+Did you mean to import TILESET_COLS?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./components/GameCanvas.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/GameCanvas.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component] 
+[browser] ./components/GameCanvas.tsx:6:1
+Export TILE_ATLAS doesn't exist in target module
+  4 | import * as PIXI from "pixi.js";
+  5 | import { AgentState, MapData, WorldState } from "@/types";
+> 6 | import { TILE_ATLAS } from "@/data/map";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface GameCanvasProps {
+  9 |   mapData: MapData;
+
+The export TILE_ATLAS was not found in module [project]/data/map.ts [app-ssr] (ecmascript).
+Did you mean to import TILESET_COLS?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./components/GameCanvas.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/GameCanvas.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component] 
+[browser] ./components/GameCanvas.tsx:6:1
+Export TILE_ATLAS doesn't exist in target module
+  4 | import * as PIXI from "pixi.js";
+  5 | import { AgentState, MapData, WorldState } from "@/types";
+> 6 | import { TILE_ATLAS } from "@/data/map";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface GameCanvasProps {
+  9 |   mapData: MapData;
+
+The export TILE_ATLAS was not found in module [project]/data/map.ts [app-client] (ecmascript).
+Did you mean to import TILESET_COLS?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./components/GameCanvas.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/GameCanvas.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component] 
+[browser] ./components/GameCanvas.tsx:6:1
+Export TILE_ATLAS doesn't exist in target module
+  4 | import * as PIXI from "pixi.js";
+  5 | import { AgentState, MapData, WorldState } from "@/types";
+> 6 | import { TILE_ATLAS } from "@/data/map";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface GameCanvasProps {
+  9 |   mapData: MapData;
+
+The export TILE_ATLAS was not found in module [project]/data/map.ts [app-ssr] (ecmascript).
+Did you mean to import TILESET_COLS?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./components/GameCanvas.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/GameCanvas.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component] 
+ POST /api/plan 500 in 899ms (next.js: 807ms, application-code: 92ms)
+[browser] ./components/GameCanvas.tsx:6:1
+Export TILE_ATLAS doesn't exist in target module
+  4 | import * as PIXI from "pixi.js";
+  5 | import { AgentState, MapData, WorldState } from "@/types";
+> 6 | import { TILE_ATLAS } from "@/data/map";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface GameCanvasProps {
+  9 |   mapData: MapData;
+
+The export TILE_ATLAS was not found in module [project]/data/map.ts [app-client] (ecmascript).
+Did you mean to import TILESET_COLS?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./components/GameCanvas.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/GameCanvas.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component] 
+[browser] ./components/GameCanvas.tsx:6:1
+Export TILE_ATLAS doesn't exist in target module
+  4 | import * as PIXI from "pixi.js";
+  5 | import { AgentState, MapData, WorldState } from "@/types";
+> 6 | import { TILE_ATLAS } from "@/data/map";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface GameCanvasProps {
+  9 |   mapData: MapData;
+
+The export TILE_ATLAS was not found in module [project]/data/map.ts [app-ssr] (ecmascript).
+Did you mean to import TILESET_COLS?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./components/GameCanvas.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/GameCanvas.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component] 
+ POST /api/plan 500 in 16ms (next.js: 10ms, application-code: 6ms)
+[browser] ./components/GameCanvas.tsx:6:1
+Export TILE_ATLAS doesn't exist in target module
+  4 | import * as PIXI from "pixi.js";
+  5 | import { AgentState, MapData, WorldState } from "@/types";
+> 6 | import { TILE_ATLAS } from "@/data/map";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface GameCanvasProps {
+  9 |   mapData: MapData;
+
+The export TILE_ATLAS was not found in module [project]/data/map.ts [app-client] (ecmascript).
+Did you mean to import TILESET_COLS?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./components/GameCanvas.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/GameCanvas.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component] 
+[browser] ./components/GameCanvas.tsx:6:1
+Export TILE_ATLAS doesn't exist in target module
+  4 | import * as PIXI from "pixi.js";
+  5 | import { AgentState, MapData, WorldState } from "@/types";
+> 6 | import { TILE_ATLAS } from "@/data/map";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface GameCanvasProps {
+  9 |   mapData: MapData;
+
+The export TILE_ATLAS was not found in module [project]/data/map.ts [app-ssr] (ecmascript).
+Did you mean to import TILESET_COLS?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./components/GameCanvas.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/GameCanvas.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component] 
+ POST /api/plan 500 in 13ms (next.js: 3ms, application-code: 10ms)
+ POST /api/plan 500 in 9ms (next.js: 3ms, application-code: 6ms)
+[browser] ./components/GameCanvas.tsx:6:1
+Export TILE_ATLAS doesn't exist in target module
+  4 | import * as PIXI from "pixi.js";
+  5 | import { AgentState, MapData, WorldState } from "@/types";
+> 6 | import { TILE_ATLAS } from "@/data/map";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface GameCanvasProps {
+  9 |   mapData: MapData;
+
+The export TILE_ATLAS was not found in module [project]/data/map.ts [app-client] (ecmascript).
+Did you mean to import TILESET_COLS?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./components/GameCanvas.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/GameCanvas.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component] 
+[browser] ./components/GameCanvas.tsx:6:1
+Export TILE_ATLAS doesn't exist in target module
+  4 | import * as PIXI from "pixi.js";
+  5 | import { AgentState, MapData, WorldState } from "@/types";
+> 6 | import { TILE_ATLAS } from "@/data/map";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface GameCanvasProps {
+  9 |   mapData: MapData;
+
+The export TILE_ATLAS was not found in module [project]/data/map.ts [app-ssr] (ecmascript).
+Did you mean to import TILESET_COLS?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./components/GameCanvas.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/GameCanvas.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component] 
+[browser] ./components/GameCanvas.tsx:6:1
+Export TILE_ATLAS doesn't exist in target module
+  4 | import * as PIXI from "pixi.js";
+  5 | import { AgentState, MapData, WorldState } from "@/types";
+> 6 | import { TILE_ATLAS } from "@/data/map";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface GameCanvasProps {
+  9 |   mapData: MapData;
+
+The export TILE_ATLAS was not found in module [project]/data/map.ts [app-client] (ecmascript).
+Did you mean to import TILESET_COLS?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./components/GameCanvas.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/GameCanvas.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component] 
+[browser] ./components/GameCanvas.tsx:6:1
+Export TILE_ATLAS doesn't exist in target module
+  4 | import * as PIXI from "pixi.js";
+  5 | import { AgentState, MapData, WorldState } from "@/types";
+> 6 | import { TILE_ATLAS } from "@/data/map";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface GameCanvasProps {
+  9 |   mapData: MapData;
+
+The export TILE_ATLAS was not found in module [project]/data/map.ts [app-ssr] (ecmascript).
+Did you mean to import TILESET_COLS?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./components/GameCanvas.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/GameCanvas.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component] 
+ POST /api/plan 500 in 9ms (next.js: 3ms, application-code: 7ms)
+ POST /api/plan 500 in 9ms (next.js: 4ms, application-code: 5ms)
+[browser] ./components/GameCanvas.tsx:6:1
+Export TILE_ATLAS doesn't exist in target module
+  4 | import * as PIXI from "pixi.js";
+  5 | import { AgentState, MapData, WorldState } from "@/types";
+> 6 | import { TILE_ATLAS } from "@/data/map";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface GameCanvasProps {
+  9 |   mapData: MapData;
+
+The export TILE_ATLAS was not found in module [project]/data/map.ts [app-client] (ecmascript).
+Did you mean to import TILESET_COLS?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./components/GameCanvas.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/GameCanvas.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component] 
+[browser] ./components/GameCanvas.tsx:6:1
+Export TILE_ATLAS doesn't exist in target module
+  4 | import * as PIXI from "pixi.js";
+  5 | import { AgentState, MapData, WorldState } from "@/types";
+> 6 | import { TILE_ATLAS } from "@/data/map";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface GameCanvasProps {
+  9 |   mapData: MapData;
+
+The export TILE_ATLAS was not found in module [project]/data/map.ts [app-ssr] (ecmascript).
+Did you mean to import TILESET_COLS?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./components/GameCanvas.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/GameCanvas.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component] 
+[browser] ./components/GameCanvas.tsx:6:1
+Export TILE_ATLAS doesn't exist in target module
+  4 | import * as PIXI from "pixi.js";
+  5 | import { AgentState, MapData, WorldState } from "@/types";
+> 6 | import { TILE_ATLAS } from "@/data/map";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface GameCanvasProps {
+  9 |   mapData: MapData;
+
+The export TILE_ATLAS was not found in module [project]/data/map.ts [app-client] (ecmascript).
+Did you mean to import TILESET_COLS?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./components/GameCanvas.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/GameCanvas.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component] 
+[browser] ./components/GameCanvas.tsx:6:1
+Export TILE_ATLAS doesn't exist in target module
+  4 | import * as PIXI from "pixi.js";
+  5 | import { AgentState, MapData, WorldState } from "@/types";
+> 6 | import { TILE_ATLAS } from "@/data/map";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface GameCanvasProps {
+  9 |   mapData: MapData;
+
+The export TILE_ATLAS was not found in module [project]/data/map.ts [app-ssr] (ecmascript).
+Did you mean to import TILESET_COLS?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./components/GameCanvas.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/GameCanvas.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component] 
+ POST /api/plan 500 in 9ms (next.js: 3ms, application-code: 6ms)
+ POST /api/plan 500 in 6ms (next.js: 1476µs, application-code: 5ms)
+[browser] ./components/GameCanvas.tsx:6:1
+Export TILE_ATLAS doesn't exist in target module
+  4 | import * as PIXI from "pixi.js";
+  5 | import { AgentState, MapData, WorldState } from "@/types";
+> 6 | import { TILE_ATLAS } from "@/data/map";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface GameCanvasProps {
+  9 |   mapData: MapData;
+
+The export TILE_ATLAS was not found in module [project]/data/map.ts [app-client] (ecmascript).
+Did you mean to import TILESET_COLS?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./components/GameCanvas.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/GameCanvas.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component] 
+[browser] ./components/GameCanvas.tsx:6:1
+Export TILE_ATLAS doesn't exist in target module
+  4 | import * as PIXI from "pixi.js";
+  5 | import { AgentState, MapData, WorldState } from "@/types";
+> 6 | import { TILE_ATLAS } from "@/data/map";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface GameCanvasProps {
+  9 |   mapData: MapData;
+
+The export TILE_ATLAS was not found in module [project]/data/map.ts [app-ssr] (ecmascript).
+Did you mean to import TILESET_COLS?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./components/GameCanvas.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/GameCanvas.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component] 
+ POST /api/plan 500 in 10ms (next.js: 4ms, application-code: 5ms)
+ POST /api/plan 500 in 7ms (next.js: 1817µs, application-code: 5ms)
+[browser] ./components/GameCanvas.tsx:6:1
+Export TILE_ATLAS doesn't exist in target module
+  4 | import * as PIXI from "pixi.js";
+  5 | import { AgentState, MapData, WorldState } from "@/types";
+> 6 | import { TILE_ATLAS } from "@/data/map";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface GameCanvasProps {
+  9 |   mapData: MapData;
+
+The export TILE_ATLAS was not found in module [project]/data/map.ts [app-client] (ecmascript).
+Did you mean to import TILESET_COLS?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./components/GameCanvas.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/GameCanvas.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component] 
+[browser] ./components/GameCanvas.tsx:6:1
+Export TILE_ATLAS doesn't exist in target module
+  4 | import * as PIXI from "pixi.js";
+  5 | import { AgentState, MapData, WorldState } from "@/types";
+> 6 | import { TILE_ATLAS } from "@/data/map";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface GameCanvasProps {
+  9 |   mapData: MapData;
+
+The export TILE_ATLAS was not found in module [project]/data/map.ts [app-ssr] (ecmascript).
+Did you mean to import TILESET_COLS?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./components/GameCanvas.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/GameCanvas.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component] 
+ POST /api/plan 500 in 11ms (next.js: 4ms, application-code: 8ms)
+ POST /api/plan 500 in 7ms (next.js: 1668µs, application-code: 5ms)
+[browser] ./components/GameCanvas.tsx:6:1
+Export TILE_ATLAS doesn't exist in target module
+  4 | import * as PIXI from "pixi.js";
+  5 | import { AgentState, MapData, WorldState } from "@/types";
+> 6 | import { TILE_ATLAS } from "@/data/map";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface GameCanvasProps {
+  9 |   mapData: MapData;
+
+The export TILE_ATLAS was not found in module [project]/data/map.ts [app-client] (ecmascript).
+Did you mean to import TILESET_COLS?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./components/GameCanvas.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/GameCanvas.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component] 
+[browser] ./components/GameCanvas.tsx:6:1
+Export TILE_ATLAS doesn't exist in target module
+  4 | import * as PIXI from "pixi.js";
+  5 | import { AgentState, MapData, WorldState } from "@/types";
+> 6 | import { TILE_ATLAS } from "@/data/map";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface GameCanvasProps {
+  9 |   mapData: MapData;
+
+The export TILE_ATLAS was not found in module [project]/data/map.ts [app-ssr] (ecmascript).
+Did you mean to import TILESET_COLS?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./components/GameCanvas.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/GameCanvas.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component] 
+ POST /api/plan 500 in 9ms (next.js: 4ms, application-code: 5ms)
+ POST /api/plan 500 in 9ms (next.js: 3ms, application-code: 6ms)
+[browser] ./components/GameCanvas.tsx:6:1
+Export TILE_ATLAS doesn't exist in target module
+  4 | import * as PIXI from "pixi.js";
+  5 | import { AgentState, MapData, WorldState } from "@/types";
+> 6 | import { TILE_ATLAS } from "@/data/map";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface GameCanvasProps {
+  9 |   mapData: MapData;
+
+The export TILE_ATLAS was not found in module [project]/data/map.ts [app-client] (ecmascript).
+Did you mean to import TILESET_COLS?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./components/GameCanvas.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/GameCanvas.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component] 
+[browser] ./components/GameCanvas.tsx:6:1
+Export TILE_ATLAS doesn't exist in target module
+  4 | import * as PIXI from "pixi.js";
+  5 | import { AgentState, MapData, WorldState } from "@/types";
+> 6 | import { TILE_ATLAS } from "@/data/map";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface GameCanvasProps {
+  9 |   mapData: MapData;
+
+The export TILE_ATLAS was not found in module [project]/data/map.ts [app-ssr] (ecmascript).
+Did you mean to import TILESET_COLS?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./components/GameCanvas.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/GameCanvas.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component] 
+ POST /api/plan 500 in 9ms (next.js: 3ms, application-code: 6ms)
+ POST /api/plan 500 in 10ms (next.js: 3ms, application-code: 6ms)
+[browser] ./components/GameCanvas.tsx:6:1
+Export TILE_ATLAS doesn't exist in target module
+  4 | import * as PIXI from "pixi.js";
+  5 | import { AgentState, MapData, WorldState } from "@/types";
+> 6 | import { TILE_ATLAS } from "@/data/map";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface GameCanvasProps {
+  9 |   mapData: MapData;
+
+The export TILE_ATLAS was not found in module [project]/data/map.ts [app-client] (ecmascript).
+Did you mean to import TILESET_COLS?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./components/GameCanvas.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/GameCanvas.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component] 
+[browser] ./components/GameCanvas.tsx:6:1
+Export TILE_ATLAS doesn't exist in target module
+  4 | import * as PIXI from "pixi.js";
+  5 | import { AgentState, MapData, WorldState } from "@/types";
+> 6 | import { TILE_ATLAS } from "@/data/map";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface GameCanvasProps {
+  9 |   mapData: MapData;
+
+The export TILE_ATLAS was not found in module [project]/data/map.ts [app-ssr] (ecmascript).
+Did you mean to import TILESET_COLS?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./components/GameCanvas.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/GameCanvas.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component] 
+ GET / 200 in 39ms (next.js: 8ms, application-code: 30ms)
+[browser] PixiJS Warning:  [Resolver] already has key: tileset overwriting (<anonymous>)
+[browser] PixiJS Warning:  [Resolver] already has key: folk overwriting (<anonymous>)
+ POST /api/plan 200 in 5ms (next.js: 1390µs, application-code: 3ms)
+ POST /api/plan 200 in 8ms (next.js: 1797µs, application-code: 6ms)
+ POST /api/plan 200 in 3ms (next.js: 843µs, application-code: 2ms)
+ POST /api/plan 200 in 2ms (next.js: 744µs, application-code: 1619µs)
+ POST /api/plan 200 in 3ms (next.js: 992µs, application-code: 2ms)
+ POST /api/plan 200 in 2ms (next.js: 642µs, application-code: 1643µs)
+ POST /api/plan 200 in 4ms (next.js: 1823µs, application-code: 2ms)
+ POST /api/plan 200 in 3ms (next.js: 715µs, application-code: 2ms)
+ POST /api/plan 200 in 5ms (next.js: 1944µs, application-code: 3ms)
+ POST /api/plan 200 in 3ms (next.js: 838µs, application-code: 1885µs)
+ POST /api/plan 200 in 6ms (next.js: 3ms, application-code: 4ms)
+ POST /api/plan 200 in 2ms (next.js: 615µs, application-code: 1730µs)
+ POST /api/plan 200 in 5ms (next.js: 1735µs, application-code: 3ms)
+ POST /api/plan 200 in 3ms (next.js: 779µs, application-code: 1774µs)
+ POST /api/chat 200 in 4ms (next.js: 1250µs, application-code: 2ms)
+ POST /api/plan 200 in 5ms (next.js: 1576µs, application-code: 3ms)
+ POST /api/plan 200 in 4ms (next.js: 1022µs, application-code: 3ms)
+ POST /api/plan 200 in 4ms (next.js: 1483µs, application-code: 3ms)
+ POST /api/plan 200 in 4ms (next.js: 2ms, application-code: 2ms)
+ POST /api/plan 200 in 8ms (next.js: 3ms, application-code: 5ms)
+ POST /api/plan 200 in 3ms (next.js: 816µs, application-code: 2ms)
+[?25h

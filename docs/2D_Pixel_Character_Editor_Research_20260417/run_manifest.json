@@ -1,0 +1,13 @@
+{
+  "query": "2D pixel character editor for random generation and face customization in games",
+  "mode": "standard",
+  "assumptions": [
+    "Target runtime is web/browser or desktop game",
+    "Random generation includes NPC crowd generation and player avatar creation",
+    "Budget/complexity target is indie-to-mid-tier"
+  ],
+  "provider_config": "WebSearch + FetchURL",
+  "start_time": "2026-04-17T17:56:00+08:00",
+  "end_time": "2026-04-17T18:05:00+08:00",
+  "status": "completed"
+}
